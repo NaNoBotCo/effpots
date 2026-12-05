@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>effpots — ECG For Flare-ups</title>
+<meta name="description" content="Your heart on your phone, checked against your doctor's numbers. For people with POTS.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://nanobotco.github.io/effpots/">
+<meta property="og:title" content="effpots — ECG For Flare-ups">
+<meta property="og:description" content="Your heart on your phone, checked against your doctor's numbers. For people with POTS.">
+<meta property="og:image" content="https://nanobotco.github.io/effpots/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://nanobotco.github.io/effpots/og.png">
+<style>
+:root{--bg:#fff;--fg:#111;--mute:#4a4a4a;--line:#d6d6d6;--card:#f5f5f2;--ok:#0b6b2e;--bad:#b00d17;--btn:#111;--btnfg:#fff;--focus:#1a5cff;font-size:20px}
+@media (prefers-color-scheme:dark){:root{--bg:#0d0f10;--fg:#f2f2f2;--mute:#b9b9b9;--line:#333;--card:#1a1d1f;--ok:#137a3a;--bad:#c4121b;--btn:#f2f2f2;--btnfg:#111;--focus:#7fa6ff}}
+*{box-sizing:border-box}
+body{margin:0;font:1rem/1.55 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;color:var(--fg);background:var(--bg)}
+main{max-width:760px;margin:0 auto;padding:24px 16px 60px}
+:focus-visible{outline:3px solid var(--focus);outline-offset:3px}
+h1{font-size:2.2rem;margin:0}h1 small{display:block;font-size:1rem;font-weight:400;color:var(--mute)}
+h2{margin:36px 0 10px}
+.lead{font-size:1.3rem;margin:14px 0 22px}
+.screens{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:20px 0}
+.screen{border-radius:16px;padding:16px;color:#fff}
+.screen b{display:block;font-size:1.2rem}
+.ok{background:var(--ok)}.bad{background:var(--bad)}
+.card{background:var(--card);border-radius:18px;padding:18px;margin:16px 0}
+.card h3{margin:0 0 4px;font-size:1.2rem}
+.price{font-size:1.5rem;font-weight:800}.price small{font-size:.9rem;font-weight:400;color:var(--mute)}
+.btn{font:inherit;font-size:1.1rem;min-height:60px;width:100%;padding:12px 18px;border-radius:14px;border:2px solid var(--btn);background:var(--btn);color:var(--btnfg);display:flex;align-items:center;justify-content:center;text-decoration:none;margin-top:12px}
+table{width:100%;border-collapse:collapse}th,td{text-align:left;padding:10px 6px;border-bottom:1px solid var(--line);vertical-align:top}
+ol li,ul li{margin:6px 0}
+.mute{color:var(--mute);font-size:.9rem}
+a{color:inherit}
+@media (max-width:520px){.screens{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<main>
+  <h1>effpots <small>ECG For Flare-ups</small></h1>
+  <p class="lead">Your heart on your phone, checked against your doctor's numbers.</p>
+  <p>For people with POTS who can't tell a bad flare-up from something worse, and whose doctor said: get a monitor, then call me when it's outside these numbers.</p>
+
+  <div class="screens" aria-hidden="true">
+    <div class="screen ok"><b>✓ Inside your limits</b>Using Dr. Somchai's numbers.</div>
+    <div class="screen bad"><b>Outside your limits</b>Heart over 150 for 1 minute. Your doctor's plan, with Call buttons.</div>
+  </div>
+
+  <h2>What it does</h2>
+  <ul>
+    <li>A big green or red answer at the top of the screen, checked every second.</li>
+    <li>Your doctor's numbers: too fast, too slow, a long gap between beats, an uneven beat, low oxygen (kit).</li>
+    <li>Outside them: red screen, beeps and buzzing, your doctor's plan in their words, and buttons to call your doctor or 911.</li>
+    <li>"Save this moment": 10 seconds of heart tracing with how you feel (dizzy, racing heart, chest pain…), sent to your doctor as a picture by LINE, WhatsApp, text or email.</li>
+    <li>A stand test: 5 minutes lying, 10 standing, with spoken prompts. It saves how far your heart rate rose.</li>
+    <li>"Breathe with me", a slow breathing pacer for while you wait.</li>
+    <li>Large text, dark mode for 3 a.m., works with screen readers.</li>
+  </ul>
+
+  <h2>What you need</h2>
+  <table>
+    <tr><th>Phone</th><td>Android: Chrome. iPhone: the free Bluefy app (Safari can't talk to Bluetooth sensors).</td></tr>
+    <tr><th>Sensor</th><td>Polar H10 chest strap (about $90; shows the heart tracing), any Bluetooth heart-rate strap ($30–80; heart rate only), or the effpots kit you build (tracing and oxygen).</td></tr>
+    <tr><th>Your doctor's numbers</th><td>How fast is too fast, how slow is too slow, and what to do then.</td></tr>
+  </table>
+
+  <h2>Get it</h2>
+  <div class="card">
+    <h3>The app</h3>
+    <div class="price">$5.55 <small>+ 48¢ card fee</small></div>
+    <p>One payment. Opens on your phone from a link that's yours.</p>
+    <a class="btn" href="https://effpots.nanobotco.workers.dev/">Buy the app</a>
+  </div>
+  <div class="card">
+    <h3>The digital kit</h3>
+    <div class="price">$5.55 <small>+ 48¢ card fee</small></div>
+    <p>Build your own sensor for about $25–40 of parts: step-by-step guide, wiring, parts list with shop links, and the firmware.</p>
+    <a class="btn" href="https://effpots.nanobotco.workers.dev/">Buy the digital kit</a>
+  </div>
+  <p class="mute">Payments by Stripe. Your card statement shows EFFPOTS.</p>
+</main>
+</body>
+</html>
